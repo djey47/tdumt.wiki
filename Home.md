@@ -11,6 +11,9 @@ _Please note that some TDUMT aspects are now covered better with TDUF toolset._
 **Database**
 * [[Tutorial: Fixing damaged database|TDUMT-DatabaseEditor-Fixing-Damaged-Database]]
 
+**Graphics**
+* [[Formats: 2DB to DDS and vice-versa|TDUMT-2db-dds]]
+
 **Showroom (dealer) customization**
 * [[Tutorial: Locating vehicle in dealer|TDUMT-VehicleManager-Locating-Vehicle-In-Dealer]]
 
