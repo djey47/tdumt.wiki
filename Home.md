@@ -24,5 +24,5 @@ _Please note that some TDUMT aspects are now covered better with TDUF toolset._
 * [[Tutorial: Creating custom track to be played in multiplayer|TDUMT-TrackPack-Creating-Custom-Track-Multiplayer]]
 
 ## Other useful tools
-* [[Re-design TDUniverse with World Editor (external link)|http://forum.turboduck.net/threads/32786-test-drive-unlimited-world-editor-v004]]. **Early WIP**
+* [[Re-design TDU map with World Editor (external link)|http://forum.turboduck.net/threads/32786-test-drive-unlimited-world-editor-v004]]. **Early WIP**
 
